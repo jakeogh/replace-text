@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "replace-text"
-version = "1!0.0.1792814315"
+version = "1!0.0.1797119811"
 description = "Replace text in files(s) or stdin."
 authors = [
     { name = "jakeogh", email = "github.com@v6y.net" },
@@ -14,7 +14,7 @@ authors = [
 dependencies = [
     "click",
     "asserttool @ git+https://git@github.com/jakeogh/asserttool@4bd23a06c2161e488415acde89c29537e6720cc1",
-    "clicktool @ git+https://git@github.com/jakeogh/clicktool@fe263331c27a4b392ce04261d83267759098d6b7",
+    "clicktool @ git+https://git@github.com/jakeogh/clicktool@826ffb53efd23d11f5b1a6fc366d5c0889220019",
     "eprint @ git+https://git@github.com/jakeogh/eprint@6ee1deca0c24b684eb5093247d6bd22e11f1b057",
 ]
 requires-python = ">=3.11"
